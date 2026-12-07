@@ -21,7 +21,3 @@
 
 ```bash
 gcc solutions/P1098.c -o a && ./a
-## 编译运行
-
-```bash
-gcc solutions/P1098.c -o a && ./a
