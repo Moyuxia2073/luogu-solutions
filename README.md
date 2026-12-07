@@ -14,4 +14,4 @@
 ## 编译运行
 
 ```bash
-gcc P1098.c -o a && ./a
+gcc solutions/P1098.c -o a && ./a
