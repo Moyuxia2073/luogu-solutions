@@ -1,6 +1,5 @@
 #include<stdio.h>
 int s[105]={0},fact[105]={0},len=105;
-void sum(int *,int *);
 void f(int *,int);
 void print(int*);
 int main(){int n;
@@ -16,13 +15,6 @@ void f(int a[],int k){
     int carry=0;
     for(int i=0;i<len;i++){
         int t=a[i]*k+carry;
-        a[i]=t%10;
-        carry=t/10;
-    }
-}
-void sum(int a[],int b[]){int carry=0;
-    for(int i=0;i<len;i++){
-        int t=a[i]+b[i]+carry;
         a[i]=t%10;
         carry=t/10;
     }
