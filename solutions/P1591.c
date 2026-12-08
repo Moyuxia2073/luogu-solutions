@@ -1,7 +1,6 @@
 #include<stdio.h>
 int s[10005]={0},f[10005]={0},len=10005;
 void d(int*,int);
-void sum(int *,int*);
 void print(int*,int);
 int main(){int t;
 scanf("%d",&t);
@@ -22,13 +21,6 @@ for(int i=0;i<len;i++){
     carry=a[i]/10;
     a[i]=a[i]%10;
 }
-}
-void sum(int a[],int b[]){int carry=0;
-    for(int i=0;i<len;i++){
-        a[i]=a[i]+b[i]+carry;
-        carry=a[i]/10;
-        a[i]%=10;
-    }
 }
 void print(int a[],int d){
     int k=len-1,cnt=0;
