@@ -1,5 +1,5 @@
 #include<stdio.h>
-int s[10005]={0},f[10005]={0},len=10005;
+int f[10005]={0},len=10005;
 void d(int*,int);
 void print(int*,int);
 int main(){int t;
